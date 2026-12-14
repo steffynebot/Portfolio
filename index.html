@@ -563,6 +563,40 @@ footer{background:#F5F8FF}
 }
 @media(prefers-reduced-motion:reduce){.visual-card,.card,.skill-card,.cert{transition:none!important}}
 
+
+/* ---------- APPLICATIONS WEB À VENIR ---------- */
+.webapps-section{background:linear-gradient(180deg,#EAF2FF 0%,#F7FAFF 100%);overflow:hidden}
+.webapps-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.webapp-card{background:#fff;border:1px solid #DDE7F8;border-radius:24px;overflow:hidden;box-shadow:0 12px 32px rgba(34,75,145,.07);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.webapp-card:hover{transform:translateY(-7px);box-shadow:0 22px 42px rgba(34,75,145,.14)}
+.webapp-feature{grid-column:1/-1;display:grid;grid-template-columns:1.05fr .95fr;align-items:stretch}
+.webapp-visual{min-height:220px;position:relative;display:grid;place-items:center;overflow:hidden;padding:28px}
+.webapp-feature .webapp-visual{min-height:290px}
+.visual-blue{background:linear-gradient(135deg,#1268EF,#32BDEB)}
+.visual-mint{background:linear-gradient(135deg,#B8F1E4,#56CDB9)}
+.visual-coral{background:linear-gradient(135deg,#FFB7A7,#FF765F)}
+.visual-lilac{background:linear-gradient(135deg,#D8C9FF,#9E8BF4)}
+.visual-yellow{background:linear-gradient(135deg,#F5F49B,#F5C94F)}
+.webapp-number{position:absolute;top:17px;left:19px;font:600 13px 'Inter',sans-serif;letter-spacing:.13em;color:rgba(17,26,54,.58)}
+.mock-window,.mock-record,.mock-ai,.mock-metrics{width:min(88%,390px);background:#fff;border:4px solid rgba(255,255,255,.8);border-radius:15px;padding:12px;box-shadow:0 18px 35px rgba(20,40,90,.18);transform:rotate(-3deg)}
+.mock-bar{display:flex;align-items:center;gap:4px;color:#8996AC;font-size:7px}.mock-bar i{width:5px;height:5px;border-radius:50%;background:#DCE5F5}.mock-bar b{margin-left:auto;color:#176BFF;letter-spacing:.12em}
+.mock-chart{height:105px;display:flex;align-items:end;gap:9px;padding:12px 10px 0;border-bottom:1px solid #E5ECF8}.mock-chart span{flex:1;border-radius:5px 5px 0 0;background:linear-gradient(180deg,#24BDE2,#176BFF)}
+.mock-lines{display:grid;gap:5px;padding-top:10px}.mock-lines i,.mock-record i,.mock-ai i{height:6px;border-radius:8px;background:#EAF0FA}.mock-lines i:nth-child(2){width:78%}.mock-lines i:nth-child(3){width:54%}
+.webapp-copy{padding:24px 26px 27px}.webapp-feature .webapp-copy{align-self:center;padding:35px}
+.webapp-status{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#176BFF;margin-bottom:12px}
+.webapp-copy h3{font:500 1.35rem/1.2 'Fraunces',Georgia,serif;letter-spacing:-.025em;margin-bottom:10px;color:#14264B}
+.webapp-copy p{font-size:13.5px;line-height:1.6;color:#65738E;margin-bottom:16px}
+.webapp-tags{display:flex;flex-wrap:wrap;gap:7px}.webapp-tags span{font-size:10.5px;padding:5px 10px;border-radius:99px;background:#EDF3FF;color:#31517F}
+.mock-flow{display:grid;justify-items:center;gap:5px;width:175px;padding:15px;background:#fff;border-radius:14px;box-shadow:0 15px 28px rgba(20,80,70,.15);transform:rotate(3deg)}
+.mock-flow b{width:100%;text-align:center;padding:9px;border-radius:7px;background:#E9FAF5;color:#187C69;font-size:9px;letter-spacing:.1em}.mock-flow span{font-size:14px;color:#187C69}
+.mock-record{transform:rotate(3deg)}.mock-record b,.mock-ai b{display:block;font:500 15px 'Fraunces',serif;margin:3px 0 14px}.mock-record i{display:block;margin:9px 0;width:95%}.mock-record i:nth-of-type(2){width:70%}.mock-record em{display:inline-block;margin-top:8px;padding:7px 12px;border-radius:20px;background:#FF765F;color:#fff;font-size:9px;font-style:normal}
+.mock-ai{transform:rotate(-3deg)}.mock-ai span{font-size:23px;color:#8E79E8}.mock-ai i{display:block;margin:8px 0;width:90%}.mock-ai i:nth-of-type(2){width:64%}.mock-ai small{display:block;margin-top:13px;color:#8E79E8;font-size:9px}
+.mock-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;transform:rotate(2deg)}.mock-metrics div{padding:12px 7px;background:#FFFBE5;border-radius:8px;text-align:center}.mock-metrics b{display:block;color:#B18A12;font:600 18px 'Fraunces',serif}.mock-metrics small{font-size:8px;color:#82734A}
+.webapps-cta{margin-top:30px;padding:34px 38px;border-radius:25px;background:linear-gradient(120deg,#14264B,#176BFF);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:28px;box-shadow:0 18px 40px rgba(23,75,170,.18)}
+.webapps-cta-kicker{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#D9F36A;font-weight:700}.webapps-cta h3{font:400 clamp(1.6rem,3vw,2.4rem)/1.1 'Fraunces',serif;margin:9px 0 10px}.webapps-cta h3 em{color:#D9F36A}.webapps-cta p{max-width:680px;color:rgba(255,255,255,.8);font-size:13.5px;line-height:1.6}
+.webapps-cta-btn{flex:none;display:inline-flex;align-items:center;gap:15px;padding:14px 19px;border-radius:99px;background:#D9F36A;color:#14264B;font-size:12.5px;font-weight:700;transition:transform .2s,background .2s}.webapps-cta-btn:hover{transform:translateY(-3px);background:#fff}
+@media(max-width:720px){.webapps-grid{grid-template-columns:1fr}.webapp-feature{grid-column:auto;display:flex;flex-direction:column}.webapp-feature .webapp-visual{min-height:230px}.webapp-feature .webapp-copy{padding:24px 26px 27px}.webapps-cta{padding:28px 24px;align-items:flex-start;flex-direction:column}.webapps-cta-btn{align-self:flex-start}}
+
 </style>
 </head>
 <body>
@@ -573,6 +607,7 @@ footer{background:#F5F8FF}
     <nav class="nav" id="nav">
       <a href="#apropos">À propos</a>
       <a href="#projets">Projets</a>
+      <a href="#applications">Applications web</a>
       <a href="#parcours">Parcours</a>
       <a href="#competences">Compétences</a>
       <a href="#contact" class="nav-cta">Me contacter</a>
@@ -661,8 +696,6 @@ footer{background:#F5F8FF}
         <h4>En un coup d'œil</h4>
         <div class="fact"><span class="fact-k">Statut</span><span class="fact-v"><span class="dot-live"></span>CDI recherché</span></div>
         <div class="fact"><span class="fact-k">Poste actuel</span><span class="fact-v">INRIA · Ingénieure d'études</span></div>
-        <div class="fact"><span class="fact-k">Localisation</span><span class="fact-v">Saint-Germain-en-Laye (78)</span></div>
-        <div class="fact"><span class="fact-k">Mobilité</span><span class="fact-v">Île-de-France</span></div>
         <div class="fact"><span class="fact-k">Langues</span><span class="fact-v">Français natif · Anglais B2</span></div>
         <div class="fact"><span class="fact-k">Certification</span><span class="fact-v">Data Scientist ML · Bac+5</span></div>
       </aside>
@@ -679,6 +712,45 @@ footer{background:#F5F8FF}
     </div>
     <div class="filters rv" id="filters"></div>
     <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+
+<section class="sec webapps-section" id="applications">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-kicker">Du besoin à l’outil</div>
+      <h2 class="sec-title">Applications web <em>à découvrir bientôt</em>.</h2>
+      <p class="sec-sub">Je développe des applications web qui rendent les données plus simples à explorer, les tâches plus faciles à automatiser et les décisions plus lisibles. Cinq réalisations viendront enrichir cette rubrique.</p>
+    </div>
+
+    <div class="webapps-grid">
+      <article class="webapp-card webapp-feature rv">
+        <div class="webapp-visual visual-blue"><span class="webapp-number">01</span><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i><b>DATA EXPLORER</b></div><div class="mock-chart"><span style="height:42%"></span><span style="height:72%"></span><span style="height:55%"></span><span style="height:88%"></span><span style="height:64%"></span><span style="height:96%"></span></div><div class="mock-lines"><i></i><i></i><i></i></div></div></div>
+        <div class="webapp-copy"><span class="webapp-status">À venir · 01 / 05</span><h3>Explorer et visualiser les données</h3><p>Une interface interactive pour filtrer, croiser et comprendre rapidement des jeux de données complexes.</p><div class="webapp-tags"><span>Data visualisation</span><span>Dashboards</span></div></div>
+      </article>
+      <article class="webapp-card rv">
+        <div class="webapp-visual visual-mint"><span class="webapp-number">02</span><div class="mock-flow"><b>COLLECTE</b><span>↓</span><b>TRAITEMENT</b><span>↓</span><b>RÉSULTAT</b></div></div>
+        <div class="webapp-copy"><span class="webapp-status">À venir · 02 / 05</span><h3>Automatiser les workflows</h3><p>Une application pour centraliser des traitements répétitifs et suivre leur exécution.</p><div class="webapp-tags"><span>Python</span><span>ETL</span></div></div>
+      </article>
+      <article class="webapp-card rv">
+        <div class="webapp-visual visual-coral"><span class="webapp-number">03</span><div class="mock-record"><b>Fiche ressource</b><i></i><i></i><i></i><em>Consulter ↗</em></div></div>
+        <div class="webapp-copy"><span class="webapp-status">À venir · 03 / 05</span><h3>Organiser une base documentaire</h3><p>Un espace de recherche et de consultation pour structurer des ressources et les rendre accessibles.</p><div class="webapp-tags"><span>Catalogue</span><span>Recherche</span></div></div>
+      </article>
+      <article class="webapp-card rv">
+        <div class="webapp-visual visual-lilac"><span class="webapp-number">04</span><div class="mock-ai"><span>✳</span><b>Analyse intelligente</b><i></i><i></i><small>Résultats prêts à examiner</small></div></div>
+        <div class="webapp-copy"><span class="webapp-status">À venir · 04 / 05</span><h3>Assister l’analyse avec l’IA</h3><p>Un outil pour accélérer le classement, le rapprochement ou l’analyse de contenus, avec validation humaine.</p><div class="webapp-tags"><span>IA / NLP</span><span>Contrôle humain</span></div></div>
+      </article>
+      <article class="webapp-card rv">
+        <div class="webapp-visual visual-yellow"><span class="webapp-number">05</span><div class="mock-metrics"><div><b>+24%</b><small>Indicateur</small></div><div><b>86</b><small>Éléments suivis</small></div><div><b>12</b><small>Rapports</small></div></div></div>
+        <div class="webapp-copy"><span class="webapp-status">À venir · 05 / 05</span><h3>Suivre une activité et ses indicateurs</h3><p>Un tableau de bord métier pour suivre des indicateurs, partager les résultats et faciliter le pilotage.</p><div class="webapp-tags"><span>KPI</span><span>Reporting</span></div></div>
+      </article>
+    </div>
+
+    <div class="webapps-cta rv">
+      <div><span class="webapps-cta-kicker">Vous avez une idée ou un besoin ?</span><h3>Et si nous créions <em>votre application</em> ensemble&nbsp;?</h3><p>Je peux étudier votre besoin et imaginer une solution web adaptée à votre activité : outil interne, application de traitement de données, automatisation ou tableau de bord interactif.</p></div>
+      <a class="webapps-cta-btn" href="mailto:andrea.nebot@outlook.com?subject=Projet%20de%20cr%C3%A9ation%20d%27application%20web">Parlons de votre projet <span>↗</span></a>
+    </div>
   </div>
 </section>
 
@@ -837,15 +909,13 @@ footer{background:#F5F8FF}
   <div class="wrap">
     <div class="contact rv">
       <h2 class="serif">Travaillons <em>ensemble</em>.</h2>
-      <p>Ouverte aux CDI en data analyse, data science et ingénierie des données en Île-de-France. Disponible pour un entretien, un échange informel ou une démonstration de projet.</p>
+      <p>Ouverte aux opportunités en data analyse, data science et ingénierie des données. Disponible pour un entretien, un échange informel ou une démonstration de projet.</p>
       <div class="contact-actions">
         <a href="mailto:andrea.nebot@outlook.com?subject=Prise%20de%20contact%20-%20Portfolio" class="c-btn c-btn-p">✉️ M'écrire</a>
         <a href="https://www.linkedin.com/in/andrea-nebot-a93763210/" target="_blank" rel="noopener" class="c-btn c-btn-g">LinkedIn ↗</a>
         <a href="https://github.com/steffynebot" target="_blank" rel="noopener" class="c-btn c-btn-g">GitHub ↗</a>
       </div>
       <div class="contact-grid">
-        <div class="c-item"><div class="c-item-k">Localisation</div><div class="c-item-v">Saint-Germain-en-Laye (78)</div></div>
-        <div class="c-item"><div class="c-item-k">Téléphone</div><div class="c-item-v"><a href="tel:+33651582027">06 51 58 20 27</a></div></div>
         <div class="c-item"><div class="c-item-k">Email</div><div class="c-item-v"><a href="mailto:andrea.nebot@outlook.com">andrea.nebot@outlook.com</a></div></div>
         <div class="c-item"><div class="c-item-k">Publication</div><div class="c-item-v"><a href="https://inria.hal.science/hal-05436705v2" target="_blank" rel="noopener">hal-05436705v2 ↗</a></div></div>
       </div>
@@ -1122,7 +1192,7 @@ burger.addEventListener('click', ()=>{
     const m = document.createElement('div');
     m.className = 'mobile-menu';
     m.style.cssText = 'position:fixed;inset:64px 0 auto;background:var(--bg);border-bottom:1px solid var(--line);padding:18px 20px 24px;display:flex;flex-direction:column;gap:4px;z-index:89';
-    m.innerHTML = ['apropos:À propos','projets:Projets','parcours:Parcours','competences:Compétences','contact:Me contacter']
+    m.innerHTML = ['apropos:À propos','projets:Projets','applications:Applications web','parcours:Parcours','competences:Compétences','contact:Me contacter']
       .map(s=>{const [id,l]=s.split(':');return `<a href="#${id}" style="padding:11px 0;font-size:15px;border-bottom:1px solid var(--line)">${l}</a>`;}).join('');
     document.body.appendChild(m);
     m.addEventListener('click', ev=>{ if(ev.target.tagName==='A'){ m.remove(); document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded','false'); }});

@@ -619,6 +619,85 @@ footer{background:#F5F8FF}
 .webapps-cta-btn{flex:none;display:inline-flex;align-items:center;gap:15px;padding:14px 19px;border-radius:99px;background:#D9F36A;color:#14264B;font-size:12.5px;font-weight:700;transition:transform .2s,background .2s}.webapps-cta-btn:hover{transform:translateY(-3px);background:#fff}
 @media(max-width:720px){.webapps-grid{grid-template-columns:1fr}.webapp-feature{grid-column:auto;display:flex;flex-direction:column}.webapp-feature .webapp-visual{min-height:230px}.webapp-feature .webapp-copy{padding:24px 26px 27px}.webapps-cta{padding:28px 24px;align-items:flex-start;flex-direction:column}.webapps-cta-btn{align-self:flex-start}}
 
+
+/* ==========================================================
+   PASSE D'ESPACEMENT - respiration generale
+   ========================================================== */
+:root{--max:1240px}
+.wrap{padding:0 32px}
+
+.sec{padding:clamp(96px,10.5vw,148px) 0!important}
+.sec-head{margin-bottom:clamp(44px,5.4vw,78px);max-width:760px}
+.sec-title{line-height:1.08}
+.sec-sub{margin-top:22px;font-size:1.06rem;line-height:1.7}
+.sec-kicker{margin-bottom:20px}
+
+.about-grid{gap:clamp(48px,6vw,88px)}
+.about-text p{margin-bottom:26px;line-height:1.8;font-size:1.05rem}
+.about-text p:first-child{font-size:1.2rem;line-height:1.6;margin-bottom:30px}
+
+.filters{gap:12px;margin-bottom:clamp(40px,4vw,56px)}
+.chip{padding:11px 20px;font-size:13.5px}
+.grid{grid-template-columns:repeat(3,1fr);gap:clamp(26px,3.2vw,44px)}
+.card{border-radius:24px}
+.card-media{aspect-ratio:4/3}
+.card-body{padding:clamp(24px,2.2vw,32px) clamp(24px,2.2vw,32px) clamp(26px,2.4vw,34px)}
+.card-meta{margin-bottom:16px;font-size:11px;letter-spacing:.12em}
+.card-title{font-size:1.38rem;line-height:1.3;margin-bottom:14px}
+.card-desc{font-size:14.6px;line-height:1.7;margin-bottom:22px}
+.card-arrow{margin-top:auto;padding-top:18px;border-top:1px solid #EEF3FC;font-size:13.5px}
+.card-num{font-size:12px;padding:7px 12px}
+
+.tl{gap:clamp(56px,7vw,104px)}
+.tl-item{padding-bottom:clamp(30px,3.4vw,46px);padding-left:34px}
+.tl-role{font-size:1.22rem;margin-bottom:6px}
+.tl-org{margin-bottom:14px;font-size:13.5px}
+.tl-desc{line-height:1.7;font-size:14.2px}
+.tl-desc li{margin-bottom:7px;line-height:1.6;font-size:13.8px}
+.tl-col h3{margin-bottom:30px}
+
+.certs{margin-top:clamp(64px,7vw,96px);padding-top:clamp(44px,4.5vw,60px)}
+.certs-h{margin-bottom:32px}
+.certs-grid{gap:clamp(18px,2vw,28px)}
+.cert{padding:26px 24px}
+
+.skills-grid{gap:clamp(22px,2.6vw,36px)}
+.skill-card{padding:clamp(24px,2.2vw,32px)}
+
+.contact-grid{gap:clamp(20px,2.4vw,34px);padding-top:40px;margin-top:12px}
+.contact p{margin-bottom:42px;line-height:1.75}
+.contact-actions{margin-bottom:64px;gap:14px}
+
+.foot{padding:44px 0}
+
+@media(max-width:1080px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .skills-grid{grid-template-columns:repeat(2,1fr)}
+  .certs-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:720px){
+  .wrap{padding:0 22px}
+  .sec{padding:76px 0!important}
+  .grid{grid-template-columns:1fr;gap:28px}
+  .skills-grid,.certs-grid,.contact-grid{grid-template-columns:1fr}
+  .about-grid,.tl{grid-template-columns:1fr;gap:44px}
+  .sec-head{margin-bottom:38px}
+  .card-body{padding:24px 22px 28px}
+}
+
+/* applications web */
+.webapps-section{padding:clamp(80px,8.5vw,120px) 0!important}
+.webapps-grid{gap:clamp(22px,2.6vw,34px)}
+.webapps-cta{margin-top:clamp(32px,3.4vw,52px);padding:clamp(32px,3.4vw,48px) clamp(28px,3.4vw,46px);gap:36px}
+.webapps-cta p{line-height:1.75;font-size:14px}
+.webapp-copy{padding:30px 32px 34px}
+.webapp-copy h3{margin-bottom:14px}
+.webapp-copy p{line-height:1.75}
+
+/* hero : un peu plus d'air sous le titre */
+.hero{padding:150px 0 clamp(72px,7vw,104px)}
+.hero-lead{margin-bottom:36px}
+.hero-actions{gap:14px}
 </style>
 </head>
 <body>
@@ -723,7 +802,7 @@ footer{background:#F5F8FF}
   </div>
 </section>
 
-<section class="sec" id="projets" style="padding-top:40px">
+<section class="sec" id="projets">
   <div class="wrap">
     <div class="sec-head rv">
       <div class="sec-kicker">Réalisations</div>
@@ -943,7 +1022,7 @@ footer{background:#F5F8FF}
   </div>
 </section>
 
-<section class="sec" id="contact" style="padding-top:0">
+<section class="sec" id="contact">
   <div class="wrap">
     <div class="contact rv">
       <h2 class="serif">Travaillons <em>ensemble</em>.</h2>

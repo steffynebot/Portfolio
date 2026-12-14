@@ -564,6 +564,28 @@ footer{background:#F5F8FF}
 @media(prefers-reduced-motion:reduce){.visual-card,.card,.skill-card,.cert{transition:none!important}}
 
 
+
+/* ---------- PROJETS STRATEGIQUES A VENIR ---------- */
+.future-projects{display:grid;grid-template-columns:1fr;gap:24px;margin:0 0 34px}
+.future-project{background:#fff;border:1px solid #DDE7F8;border-radius:25px;overflow:hidden;box-shadow:0 14px 36px rgba(34,75,145,.08)}
+.future-project-main{display:grid;grid-template-columns:.9fr 1.1fr;min-height:270px}
+.future-project-main img{width:100%;height:100%;min-height:270px;object-fit:cover;background:#EAF2FF}
+.future-project-copy{padding:30px;align-self:center}
+.future-label{display:inline-flex;padding:6px 11px;border-radius:99px;background:#FFF3C4;color:#8A6500;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:13px}
+.future-project-copy h3{font:500 clamp(1.35rem,2.4vw,1.9rem)/1.18 'Fraunces',Georgia,serif;color:#14264B;margin-bottom:10px}
+.future-project-copy p{color:#65738E;font-size:13.5px;line-height:1.6;margin-bottom:13px}
+.future-project-copy ul{padding-left:18px;color:#52627D;font-size:12.5px;line-height:1.8}
+.anr-project-head{padding:27px 30px 12px}
+.anr-project-head h3{font:500 1.55rem/1.2 'Fraunces',Georgia,serif;color:#14264B;margin:10px 0}
+.anr-project-head p{font-size:13.5px;color:#65738E;max-width:760px;line-height:1.6}
+.anr-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:12px 20px 22px}
+.anr-tile{min-width:0;background:#F5F8FF;border-radius:15px;overflow:hidden}
+.anr-tile img{width:100%;height:125px;object-fit:cover}
+.anr-tile div{padding:12px}
+.anr-tile b{display:block;color:#19335F;font-size:12px;margin-bottom:5px}
+.anr-tile p{font-size:11px;line-height:1.45;color:#65738E}
+@media(max-width:720px){.future-project-main{grid-template-columns:1fr}.future-project-main img{height:190px;min-height:190px}.future-project-copy{padding:24px}.anr-tiles{grid-template-columns:repeat(2,1fr);padding:10px 14px 16px}.anr-tile img{height:105px}}
+
 /* ---------- APPLICATIONS WEB À VENIR ---------- */
 .webapps-section{background:linear-gradient(180deg,#EAF2FF 0%,#F7FAFF 100%);overflow:hidden}
 .webapps-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
@@ -674,27 +696,25 @@ footer{background:#F5F8FF}
     <div class="about-grid">
       <div class="about-text rv">
         <div class="sec-kicker">Mon profil</div>
-        <h2 class="sec-title">La donnée n'a de valeur que si quelqu'un <em>s'en sert</em>.</h2>
+        <h2 class="sec-title">Je transforme les données complexes en connaissances, en outils et en solutions qui éclairent la décision.</h2>
         <p style="margin-top:26px">
-          Je travaille au sein du groupe Datalake de l'INRIA depuis juin 2024. Ma mission tient en une phrase :
-          rendre des données de recherche exploitables, fiables et lisibles, de la collecte jusqu'au tableau de bord.
-          Concrètement, je construis des pipelines ETL, je pose des contrôles qualité, je documente les traitements,
-          puis je restitue avec Streamlit, Plotly, Tableau, Power BI ou Qlik.
+          Data Analyst et Data Scientist, avec quatre ans d'expérience, j'interviens sur l'ensemble de la chaîne de valorisation des données : de leur collecte et leur structuration jusqu'à leur analyse, leur exploitation et leur restitution sous forme d'outils interactifs et d'indicateurs d'aide à la décision.
         </p>
         <p>
-          Quatre ans d'expérience en data, dont deux et demi dans un environnement de recherche exigeant, où la
-          traçabilité et la rigueur ne sont pas optionnelles. Je travaille avec Python, SQL et R, sur des APIs
-          scientifiques comme HAL, OpenAlex, DBLP ou Zenodo, et sur des référentiels de qualité comme le ROR.
+          Depuis juin 2024, j'exerce au sein du groupe Datalake de l'INRIA en tant qu'ingénieure d'études, chargée du traitement des données scientifiques. J'y conçois et optimise des chaînes de traitement automatisées, fiabilise et enrichis des données hétérogènes, développe des méthodes de contrôle qualité et exploite des sources scientifiques telles que HAL, OpenAlex, DBLP et Zenodo. Mes travaux couvrent notamment la bibliométrie, la scientométrie, l'analyse textuelle et la valorisation de la production scientifique.
         </p>
         <p>
-          Ce qui me distingue, c'est de couvrir toute la chaîne sans dépendre de personne : nettoyage, modélisation,
-          documentation, visualisation, formation des collègues. Et une licence de sciences humaines qui m'a appris
-          à interroger ce que les chiffres ne disent pas.
+          Au-delà du traitement et de l'analyse, je conçois des produits data adaptés aux besoins des utilisateurs : tableaux de bord interactifs, applications web, outils d'automatisation et solutions intégrant l'intelligence artificielle et le machine learning. Je mobilise notamment Python, SQL, R, KNIME, Streamlit, Plotly et Tableau pour transformer des problématiques complexes en outils concrets, accessibles et réutilisables.
+        </p>
+        <p>
+          Mon rôle comprend également une dimension de coordination et de transmission. J'anime le groupe Datalake, réunissant cinq collaborateurs, organise les travaux collectifs, accompagne les projets, documente les méthodes et forme les équipes aux outils et aux bonnes pratiques. J'accorde une importance particulière à l'autonomie des utilisateurs, au partage des connaissances et à la pérennisation des solutions développées.
+        </p>
+        <p>
+          Mon parcours, à la croisée de la data, des sciences humaines et de plusieurs secteurs d'activité, m'a permis de développer une approche à la fois analytique, transversale et orientée métier. Curieuse et autonome, je m'attache à comprendre les enjeux derrière les données, à en identifier les limites et à produire des analyses rigoureuses, documentées et compréhensibles, au service de la recherche comme des organisations.
         </p>
       </div>
       <aside class="factcard rv">
         <h4>En un coup d'œil</h4>
-        <div class="fact"><span class="fact-k">Statut</span><span class="fact-v"><span class="dot-live"></span>CDI recherché</span></div>
         <div class="fact"><span class="fact-k">Poste actuel</span><span class="fact-v">INRIA · Ingénieure d'études</span></div>
         <div class="fact"><span class="fact-k">Langues</span><span class="fact-v">Français natif · Anglais B2</span></div>
         <div class="fact"><span class="fact-k">Certification</span><span class="fact-v">Data Scientist ML · Bac+5</span></div>
@@ -722,6 +742,24 @@ footer{background:#F5F8FF}
       <div class="sec-kicker">Du besoin à l’outil</div>
       <h2 class="sec-title">Applications web <em>à découvrir bientôt</em>.</h2>
       <p class="sec-sub">Je développe des applications web qui rendent les données plus simples à explorer, les tâches plus faciles à automatiser et les décisions plus lisibles. Cinq réalisations viendront enrichir cette rubrique.</p>
+    </div>
+
+    <div class="future-projects">
+      <article class="future-project rv">
+        <div class="future-project-main">
+          <img src="https://images.openai.com/static-rsc-4/jbpiYUpIKejMzvXjy3qEWTNi3hAcj8Td0wf2tciD-hEYfTSkqmIF1fu90xjr11lK8D5Jkg4QFjDSjamWkyMNX9riZwh25EzuFlQ9d3ME4yWyL9SCfDwAFe_rOyXI03OvnzaPHSleMQYY4dT0FFfM9IPBmY42-Q25QRnhJhdGcBw?purpose=inline" alt="Inspiration visuelle AIDA Dashboard" loading="lazy">
+          <div class="future-project-copy"><span class="future-label">Projet à venir · 01</span><h3>Indicateurs DGDS – Conférences scientifiques</h3><p>Analyse des conférences en cybersécurité, intelligence artificielle et informatique quantique, dans l'esprit du AIDA Dashboard · SKM3.</p><ul><li>Évolution des conférences et publications</li><li>Indicateurs de présence et de positionnement scientifique</li><li>Comparaisons thématiques et temporelles</li><li>Tableaux de bord d'aide à la décision</li></ul></div>
+        </div>
+      </article>
+      <article class="future-project rv">
+        <div class="anr-project-head"><span class="future-label">Concept à venir · Dashboard ANR</span><h3>ANR Research Dashboard</h3><p>Un tableau de bord exploratoire réunissant quatre angles complémentaires pour suivre, cartographier et valoriser les projets financés par l'ANR.</p></div>
+        <div class="anr-tiles">
+          <div class="anr-tile"><img src="https://images.openai.com/static-rsc-4/ESIpfDjB0mfhqb_-rarDoQBQLypZyGhjcWmW39KIl5O0FCfy62ReBLftYtgSOO9z6MCAjtrX0lQZyeJGFr7Q4Rv5WBQmkeUyNDLhCYbMaXiMH5VKGSrTURsNUSENnNjPS3aK9CVyrbIZ98izyJGtgL3qOdBpo_mgny-deqFVt88?purpose=inline" alt="Illustration suivi de projets" loading="lazy"><div><b>01 · ANR Project Monitor</b><p>Financements, partenaires, échéances, livrables et résultats scientifiques.</p></div></div>
+          <div class="anr-tile"><img src="https://images.openai.com/static-rsc-4/lTLJoCRY_6uGf1mFsU6CZlDWvJmTyXIdhHvvBQLChxEhGMd-EQ-igUBYNcBc6xWok0rZjy-xdS_3AYI9sQ2xfq7NJilz8PM8iowoxOa8coLKEklXnNTUjfV15nU_vrBViKJ8RYkxlbIk59NcSjLU9OPShbPAvKzFJn2uewim4rQ?purpose=inline" alt="Illustration réseau de collaborations" loading="lazy"><div><b>02 · ANR Collaboration Network</b><p>Cartographie des collaborations entre laboratoires, établissements et partenaires.</p></div></div>
+          <div class="anr-tile"><img src="https://images.openai.com/static-rsc-4/EUVskgygzyNr_V01RqNqSMQcybawA9G-Vxak3iluHv_FmVpJIp7BOuZ86JiM141FwI22ptgnbPGe8VrNrYgBPFIPxVrYGXTjEbyjeFxkzbr0MX9YYFNQZtFZs_Ga4jENekDL-bB_sQnRNImFLTKzU8CNhLpltqAe-zt2mFSnzvQ?purpose=inline" alt="Illustration impact scientifique" loading="lazy"><div><b>03 · ANR Research Impact</b><p>Publications, citations, brevets, valorisation et résultats.</p></div></div>
+          <div class="anr-tile"><img src="https://images.openai.com/static-rsc-4/6TzAcCDEDZeuk7eF4vSeCE_eE0gAcBICEoteBcqL5PIRazRZ8iQWLDBPXs7YMwSvzLVSxjcC6gnZ4dBSgei5Qe30bK2MoQ_ng8neZIHBPFiF1Snuqnrz2GHD2yDKJ7ZkGxfp7wBojq8hx91D2ogqYLH67fqen9f5g88jlJq6yTU?purpose=inline" alt="Illustration intelligence de recherche" loading="lazy"><div><b>04 · ANR Research Intelligence</b><p>Exploration des projets, tendances thématiques et rapprochement des sujets.</p></div></div>
+        </div>
+      </article>
     </div>
 
     <div class="webapps-grid">
